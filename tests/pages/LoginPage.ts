@@ -18,8 +18,12 @@ export class LoginPage {
     await expect(this.page.locator('#flash')).toContainText('You logged into a secure area!');
   }
 
-  async expectLoginError() {
+  async expectInvalidUsernameError() {
     await expect(this.page.locator('#flash')).toContainText('Your username is invalid!');
+  }
+
+  async expectInvalidPasswordError() {
+    await expect(this.page.locator('#flash')).toContainText('Your password is invalid!');
   }
 
   async logout() {

@@ -16,9 +16,14 @@ Then('a área segura deve ser exibida', async ({ page }) => {
   await loginPage.expectSecureArea();
 });
 
-Then('uma mensagem de erro de login deve ser exibida', async ({ page }) => {
+Then('uma mensagem de erro de usuário inválido deve ser exibida', async ({ page }) => {
   const loginPage = new LoginPage(page);
-  await loginPage.expectLoginError();
+  await loginPage.expectInvalidUsernameError();
+});
+
+Then('uma mensagem de erro de senha inválida deve ser exibida', async ({ page }) => {
+  const loginPage = new LoginPage(page);
+  await loginPage.expectInvalidPasswordError();
 });
 
 When('eu clico em logout', async ({ page }) => {

@@ -6,7 +6,7 @@ Given('que eu estou na página de adicionar e remover elementos', async ({ page 
   await addRemovePage.goto();
 });
 
-When(/eu clico no botão Add Element (\d+) veze?s/, async ({ page }, times: string) => {
+When(/^eu clico no botão Add Element (\d+) vez(?:es)?$/, async ({ page }, times: string) => {
   const addRemovePage = new AddRemovePage(page);
   const amount = Number(times);
 

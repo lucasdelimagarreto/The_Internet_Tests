@@ -2,8 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 import { defineBddConfig } from 'playwright-bdd';
 
 const testDir = defineBddConfig({
-  paths: ['features/**/*.feature'],
-  require: ['tests/steps/**/*.ts', 'tests/support/**/*.ts'],
+  features: ['features/**/*.feature'],
+  steps: ['tests/steps/**/*.ts', 'tests/support/**/*.ts'],
 });
 
 export default defineConfig({

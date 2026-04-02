@@ -65,8 +65,12 @@ O workflow `.github/workflows/playwright.yml` executa automaticamente os testes 
 - relatório HTML do Playwright
 - evidências em `test-results`
 
-## Observação
-Para subir no GitHub:
+## Observações importantes
+- O arquivo `tests/support/bdd.ts` usa `test` de `playwright-bdd` e `expect` de `@playwright/test`.
+- Os steps usam a fixture padrão `page`, o que evita erros de tipagem com fixtures customizadas não declaradas.
+- O step de Add/Remove aceita tanto `1 vez` quanto `2 vezes`.
+
+## Subindo no GitHub
 
 ```bash
 git init
