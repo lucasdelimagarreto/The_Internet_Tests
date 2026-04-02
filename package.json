@@ -1,0 +1,21 @@
+{
+  "name": "playwright-bdd-the-internet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação E2E com Playwright + Gherkin para o site The Internet",
+  "scripts": {
+    "bddgen": "bddgen",
+    "test": "npm run bddgen && playwright test",
+    "test:headed": "npm run bddgen && playwright test --headed",
+    "test:ui": "npm run bddgen && playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "playwright": "^1.55.0",
+    "playwright-bdd": "^8.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "@types/node": "^24.3.0"
+  }
+}
