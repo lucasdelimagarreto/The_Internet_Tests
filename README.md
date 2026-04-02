@@ -77,6 +77,6 @@ git init
 git add .
 git commit -m "feat: adiciona automação BDD com Playwright"
 git branch -M main
-git remote add origin <URL_DO_SEU_REPOSITORIO>
+git remote add origin <https://github.com/lucasdelimagarreto/The_Internet_Tests>
 git push -u origin main
 ```
